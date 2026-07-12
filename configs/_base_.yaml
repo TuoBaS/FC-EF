@@ -21,6 +21,7 @@ data:
   num_workers: 0
   normalize: true
   augment: true
+  use_rectified: true             # true 时优先读取 imgs_1_rect / imgs_2_rect
 
 train:
   epochs: 50

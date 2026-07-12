@@ -25,20 +25,23 @@ FC-EF、FC-Siam-conc 和 FC-Siam-diff 三种网络，把原始 notebook 风格�
 
 ## 数据目录
 
-默认假设数据放在 `./OSCD/`：
+默认假设数据放在 `./OSCD/`。当前代码会自动识别官方 OSCD 解压结构：
 
 ```text
 OSCD/
-  train.txt
-  test.txt
-  scene_name/
-    imgs_1/
-    imgs_2/
-    cm/
-      cm.png
+  Onera Satellite Change Detection dataset - Images/
+    train.txt
+    test.txt
+    city_name/
+      imgs_1_rect/
+      imgs_2_rect/
+  Onera Satellite Change Detection dataset - Train Labels/
+    city_name/cm/cm.png
+  Onera Satellite Change Detection dataset - Test Labels/
+    city_name/cm/cm.png
 ```
 
-`train.txt` 和 `test.txt` 可以是逗号分隔，也可以是一行一个 scene 名。
+详细的数据结构、波段含义和处理流程见 [docs/OSCD_DATASET_GUIDE.md](docs/OSCD_DATASET_GUIDE.md)。
 
 ## 环境
 
