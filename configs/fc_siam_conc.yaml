@@ -1,0 +1,6 @@
+_base_: _base_.yaml
+
+model:
+  name: siam-conc
+
+work_dir: checkpoints/fc_siam_conc

@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+checkpoints/
+outputs/
+predictions/
+runs/
+OSCD/
+
+*.pth
+*.pt
+*.ckpt
+
+.idea/
+.vscode/

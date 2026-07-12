@@ -1,0 +1,6 @@
+numpy
+scipy
+PyYAML
+torch
+tqdm
+pytest

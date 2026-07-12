@@ -1,0 +1,6 @@
+_base_: _base_.yaml
+
+model:
+  name: ef
+
+work_dir: checkpoints/fc_ef
